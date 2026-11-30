@@ -88,15 +88,15 @@ int main(void)
 
 ---
 
-### 📊 GitHub stats
+### ⚡ Stats & activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kyara13&show_icons=true&hide_border=true&bg_color=fff0f5&title_color=ff69b4&icon_color=ff69b4&text_color=5a3e4b&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyara13&layout=compact&hide_border=true&bg_color=fff0f5&title_color=ff69b4&text_color=5a3e4b" />
+  <img height="180" src="https://streak-stats.demolab.com?user=kyara13&hide_border=false&border_radius=14&background=0B0218&border=FF69B4&stroke=FF69B4&ring=FF69B4&fire=FF69B4&currStreakNum=FFFFFF&sideNums=FFD6EA&currStreakLabel=FF69B4&sideLabels=FFD6EA&dates=B98BA6" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyara13&layout=compact&langs_count=6&hide=batchfile&border_radius=14&bg_color=0b0218&title_color=ff69b4&text_color=ffd6ea&border_color=ff69b4&custom_title=Most%20used%20languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=kyara13&hide_border=true&background=FFF0F5&ring=FF69B4&fire=FF69B4&currStreakLabel=FF69B4&sideLabels=5A3E4B&currStreakNum=5A3E4B&sideNums=5A3E4B&dates=9C7A8A&stroke=FFB6C1" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kyara13&bg_color=0b0218&color=ffd6ea&line=ff69b4&point=ffffff&area=true&area_color=ff69b4&title_color=ff69b4&hide_border=false&border_color=ff69b4&radius=14&custom_title=Contribution%20activity" />
 </p>
 
 ---
@@ -107,5 +107,5 @@ int main(void)
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff69b4,50:ff8fb1,100:ffb6c1&height=120&section=footer" width="100%" />
+  <img src="./assets/footer.svg" width="100%" alt="Thanks for visiting" />
 </p>

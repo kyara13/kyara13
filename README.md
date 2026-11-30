@@ -16,12 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/lately.svg" width="100%" alt="Lately: what my GitHub has been up to" />
-</p>
-
-<p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=kyara13&hide_border=false&border_radius=8&background=0C0010&border=FF6EC7&stroke=FF2E9A&ring=FF2E9A&fire=FF6EC7&currStreakNum=FFF4FB&sideNums=FFC2E6&currStreakLabel=FF6EC7&sideLabels=FFC2E6&dates=B5649A" alt="Contribution streak" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyara13&layout=compact&langs_count=6&hide=batchfile&hide_border=false&border_radius=8&bg_color=0c0010&border_color=ff6ec7&title_color=ff6ec7&text_color=ffc2e6&custom_title=Languages%20I%20use%20most" alt="Most used languages" />
+  <img src="./assets/stats.svg" width="100%" alt="GitHub stats: 80 contributions this year, a 4 day streak, a pink contribution grid and the languages I use most" />
 </p>
 
 <p align="center">

@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb6c1,50:ff8fb1,100:ff69b4&height=200&section=header&text=Hi,%20I'm%20Kyara%20%F0%9F%8C%B8&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Computer%20Engineering%20%C2%B7%20AI%20%C2%B7%20UX%2FUI&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+  <img src="./assets/banner.svg" width="100%" alt="Kyara banner" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF69B4&center=true&vCenter=true&width=640&lines=International+Computer+Engineering+student+%40+La+Salle;Building+open+AI+for+social+impact+%F0%9F%A4%96;Designing+interfaces+people+enjoy+%F0%9F%8E%A8;Hackathons%2C+tech+clubs+%26+communities+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF69B4&center=true&vCenter=true&width=700&lines=Machine+Learning+%E2%80%A2+Full+Stack+%E2%80%A2+Design;Training+models+that+see+%26+learn;Building+apps+from+database+to+UI;Designing+interfaces+people+love;Honestly%3F+I+love+ALL+of+it+%E2%9C%A8" alt="Typing SVG" />
   </a>
 </p>
 
@@ -17,7 +17,7 @@
 
 ---
 
-### 🌸 About me
+### ✨ About me
 
 ```c
 #include <stdio.h>
@@ -26,7 +26,7 @@ int main(void)
 {
     char name[] = "Kyara Gamarra";
     char studies[] = "International Computer Engineering @ La Salle - URL";
-    char interests[] = "AI & data, UX/UI design, open source";
+    char interests[] = "Machine Learning, Full Stack & UX/UI design";
     char now[] = "Hackathons, organizing tech events & building side projects";
 
     printf("%s\n%s\n%s\n%s\n", name, studies, interests, now);
@@ -35,8 +35,10 @@ int main(void)
 ```
 
 - 🎓 2nd-year **International Computer Engineering** student at **La Salle – Universitat Ramon Llull**
-- 🤖 Interested in **AI, machine learning & data** — and in using them for social impact
-- 🎨 Love **UX/UI design**: I enjoy turning ideas into clean, friendly interfaces
+- 🤖 Into **Machine Learning & AI** — especially computer vision and AI for social impact
+- 💻 **Full Stack**: from the database (PostgreSQL) to the interface
+- 🎨 **UX/UI design**: turning ideas into clean, friendly interfaces
+- 💗 Honestly? I love **all of it** — and building things where they meet
 - 🏆 Hackathon participant (**HackEPS 2026**) and community organizer (**Technova Young**, T-Spark)
 - 💬 Ask me about **AI, design, hackathons or women in tech**
 

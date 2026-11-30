@@ -91,13 +91,10 @@ int main(void)
 ### ⚡ Stats & activity
 
 <p align="center">
-  <img height="180" src="https://streak-stats.demolab.com?user=kyara13&hide_border=false&border_radius=14&background=0B0218&border=FF69B4&stroke=FF69B4&ring=FF69B4&fire=FF69B4&currStreakNum=FFFFFF&sideNums=FFD6EA&currStreakLabel=FF69B4&sideLabels=FFD6EA&dates=B98BA6" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyara13&layout=compact&langs_count=6&hide=batchfile&border_radius=14&bg_color=0b0218&title_color=ff69b4&text_color=ffd6ea&border_color=ff69b4&custom_title=Most%20used%20languages" />
+  <img height="170" src="https://streak-stats.demolab.com?user=kyara13&hide_border=false&border_radius=14&background=0B0218&border=FF69B4&stroke=FF69B4&ring=FF69B4&fire=FF69B4&currStreakNum=FFFFFF&sideNums=FFD6EA&currStreakLabel=FF69B4&sideLabels=FFD6EA&dates=B98BA6" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyara13&layout=compact&langs_count=6&hide=batchfile&border_radius=14&bg_color=0b0218&title_color=ff69b4&text_color=ffd6ea&border_color=ff69b4&custom_title=Most%20used%20languages" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kyara13&bg_color=0b0218&color=ffd6ea&line=ff69b4&point=ffffff&area=true&area_color=ff69b4&title_color=ff69b4&hide_border=false&border_color=ff69b4&radius=14&custom_title=Contribution%20activity" />
-</p>
 
 ---
 

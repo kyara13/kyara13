@@ -76,7 +76,7 @@ int main(void)
 
 <p align="center">
   <b>Data, graphics & tools</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,opengl,git,github,bitbucket,idea,vscode,visualstudio&theme=light" />
+  <img src="https://skillicons.dev/icons?i=postgres,git,github,bitbucket,idea,vscode,visualstudio&theme=light" />
 </p>
 
 <p align="center">

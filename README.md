@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/about.svg" width="100%" alt="Hello! Studying International Computer Engineering at La Salle. Machine learning, full stack, design and community." />
+  <img src="./assets/about.svg" width="100%" alt="About me: studying International Computer Engineering at La Salle. Machine learning, full stack, design and community." />
 </p>
 
 <p align="center">
@@ -20,8 +20,8 @@
 </p>
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=kyara13&hide_border=true&border_radius=28&background=FFEAF3&stroke=FF3DA5&ring=FF3DA5&fire=2F5BEA&currStreakNum=2B0B2E&sideNums=2B0B2E&currStreakLabel=FF3DA5&sideLabels=2B0B2E&dates=7A5A7D" alt="Contribution streak" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyara13&layout=compact&langs_count=6&hide=batchfile&hide_border=true&border_radius=28&bg_color=ffeaf3&title_color=ff3da5&text_color=2b0b2e&custom_title=Languages%20I%20use%20most" alt="Most used languages" />
+  <img height="170" src="https://streak-stats.demolab.com?user=kyara13&hide_border=false&border_radius=8&background=0C0010&border=FF6EC7&stroke=FF2E9A&ring=FF2E9A&fire=FF6EC7&currStreakNum=FFF4FB&sideNums=FFC2E6&currStreakLabel=FF6EC7&sideLabels=FFC2E6&dates=B5649A" alt="Contribution streak" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyara13&layout=compact&langs_count=6&hide=batchfile&hide_border=false&border_radius=8&bg_color=0c0010&border_color=ff6ec7&title_color=ff6ec7&text_color=ffc2e6&custom_title=Languages%20I%20use%20most" alt="Most used languages" />
 </p>
 
 <p align="center">
